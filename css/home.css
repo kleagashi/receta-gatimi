@@ -45,3 +45,32 @@
 .hero-content .btn:hover::after {
   content: " \2661";
 }
+
+.kategorite {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.kategorite h2 {
+  color: var(--ngjyra-kryesore);
+  margin-bottom: 30px;
+}
+
+.kategorite-lista {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.kategoria {
+  background: var(--ngjyra-dytesore);
+  padding: 24px;
+  border-radius: 12px;
+  width: 260px;
+}
+
+.kategoria h3 {
+  color: var(--ngjyra-kryesore);
+  margin-bottom: 10px;
+}
