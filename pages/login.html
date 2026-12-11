@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login | Receta Gatimi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="../index.html">Ballina</a></li>
+          <li><a href="recetat.html">Recetat</a></li>
+          <li><a href="rreth-nesh.html">Rreth nesh</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="login">
+        <h1>Hyr në llogari</h1>
+        <form id="loginForm">
+          <label for="email">Email</label>
+          <input type="email" id="email" />
+
+          <label for="password">Fjalëkalimi</label>
+          <input type="password" id="password" />
+
+          <div class="remember">
+            <input type="checkbox" id="remember" />
+            <label for="remember">Më mbaj mend</label>
+          </div>
+
+          <button type="submit" class="btn">Hyr</button>
+        </form>
+        <p>Nuk ke llogari? <a href="register.html">Regjistrohu</a></p>
+      </section>
+    </main>
+
+    <script src="../js/login.js"></script>
+  </body>
+</html>
