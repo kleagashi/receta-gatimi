@@ -11,3 +11,9 @@
   --teksti: #4a3040;
   --ngjyra-butonit: #ef8fa9;
 }
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--sfondi);
+  color: var(--teksti);
+}
