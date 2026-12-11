@@ -17,3 +17,21 @@ body {
   background: var(--sfondi);
   color: var(--teksti);
 }
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  padding: 15px 30px;
+  background: var(--ngjyra-kryesore);
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--ngjyra-dytesore);
+}
