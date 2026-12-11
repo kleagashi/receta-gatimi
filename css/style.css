@@ -4,3 +4,10 @@
   padding: 0;
   box-sizing: border-box;
 }
+:root {
+  --ngjyra-kryesore: #d6577b;
+  --ngjyra-dytesore: #ffd6e0;
+  --sfondi: #fff5f7;
+  --teksti: #4a3040;
+  --ngjyra-butonit: #ef8fa9;
+}
