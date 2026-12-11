@@ -35,3 +35,16 @@ nav a {
 nav a:hover {
   color: var(--ngjyra-dytesore);
 }
+
+.btn {
+  background: var(--ngjyra-butonit);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--ngjyra-kryesore);
+}
