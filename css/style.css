@@ -1,0 +1,50 @@
+/* Stilet globale */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+:root {
+  --ngjyra-kryesore: #d6577b;
+  --ngjyra-dytesore: #ffd6e0;
+  --sfondi: #fff5f7;
+  --teksti: #4a3040;
+  --ngjyra-butonit: #ef8fa9;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--sfondi);
+  color: var(--teksti);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  padding: 15px 30px;
+  background: var(--ngjyra-kryesore);
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: var(--ngjyra-dytesore);
+}
+
+.btn {
+  background: var(--ngjyra-butonit);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--ngjyra-kryesore);
+}
