@@ -4,6 +4,7 @@
   padding: 30px;
   background: var(--ngjyra-dytesore);
   border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(214, 87, 123, 0.15);
 }
 
 .login h1 {
@@ -34,4 +35,23 @@
 .login p {
   text-align: center;
   margin-top: 16px;
+}
+
+.login a {
+  color: var(--ngjyra-kryesore);
+  font-weight: bold;
+}
+
+.login .btn {
+  margin-top: 8px;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+}
+
+.login input[type="email"]:focus,
+.login input[type="password"]:focus {
+  outline: none;
+  border-color: var(--ngjyra-kryesore);
+  box-shadow: 0 0 0 3px rgba(214, 87, 123, 0.2);
 }
