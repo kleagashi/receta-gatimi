@@ -1,0 +1,40 @@
+.about {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.about h1 {
+  color: var(--ngjyra-kryesore);
+  margin-bottom: 16px;
+}
+
+.about p {
+  line-height: 1.6;
+}
+
+.about h2 {
+  color: var(--ngjyra-kryesore);
+  margin: 40px 0 20px;
+}
+
+.ekipi {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.anetari {
+  background: var(--ngjyra-dytesore);
+  padding: 24px;
+  border-radius: 12px;
+  width: 260px;
+  box-shadow: 0 8px 24px rgba(214, 87, 123, 0.15);
+}
+
+.anetari h3 {
+  color: var(--ngjyra-kryesore);
+  margin-bottom: 8px;
+}
