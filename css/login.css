@@ -55,3 +55,9 @@
   border-color: var(--ngjyra-kryesore);
   box-shadow: 0 0 0 3px rgba(214, 87, 123, 0.2);
 }
+
+.error {
+  color: #c0392b;
+  font-size: 0.85rem;
+  min-height: 1em;
+}

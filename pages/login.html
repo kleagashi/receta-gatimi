@@ -26,9 +26,16 @@
         <form id="loginForm">
           <label for="email">Email</label>
           <input type="email" id="email" />
+          <small class="error" id="emailError"></small>
 
           <label for="password">Fjalëkalimi</label>
           <input type="password" id="password" />
+          <small class="error" id="passwordError"></small>
+
+          <div class="remember">
+            <input type="checkbox" id="showPassword" />
+            <label for="showPassword">Shfaq fjalëkalimin</label>
+          </div>
 
           <div class="remember">
             <input type="checkbox" id="remember" />
