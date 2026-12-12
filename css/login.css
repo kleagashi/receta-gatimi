@@ -1,0 +1,37 @@
+.login {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  background: var(--ngjyra-dytesore);
+  border-radius: 12px;
+}
+
+.login h1 {
+  text-align: center;
+  color: var(--ngjyra-kryesore);
+  margin-bottom: 20px;
+}
+
+.login form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login input[type="email"],
+.login input[type="password"] {
+  padding: 10px;
+  border: 1px solid var(--ngjyra-butonit);
+  border-radius: 8px;
+}
+
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.login p {
+  text-align: center;
+  margin-top: 16px;
+}
