@@ -38,3 +38,13 @@
   color: var(--ngjyra-kryesore);
   margin-bottom: 8px;
 }
+
+@media (max-width: 600px) {
+  .about h1 {
+    font-size: 1.6rem;
+  }
+
+  .anetari {
+    width: 100%;
+  }
+}

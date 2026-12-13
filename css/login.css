@@ -61,3 +61,10 @@
   font-size: 0.85rem;
   min-height: 1em;
 }
+
+@media (max-width: 600px) {
+  .login {
+    margin: 20px auto;
+    padding: 20px;
+  }
+}
