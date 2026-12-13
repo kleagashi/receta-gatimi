@@ -1,5 +1,5 @@
 .hero {
-  min-height: 75vh;
+  min-height: 50vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -109,4 +109,12 @@
   .slide {
     height: 220px;
   }
+}
+
+.kategoria {
+  transition: transform 0.25s ease;
+}
+
+.kategoria:hover {
+  transform: translateY(-5px);
 }
