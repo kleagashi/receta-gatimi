@@ -1,3 +1,9 @@
+main {
+  position: relative;
+  overflow: hidden;
+  min-height: 600px;
+}
+
 .about {
   max-width: 800px;
   margin: 50px auto;
@@ -32,11 +38,53 @@
   border-radius: 12px;
   width: 260px;
   box-shadow: 0 8px 24px rgba(214, 87, 123, 0.15);
+  transition: transform 0.25s ease;
+}
+
+.anetari:hover {
+  transform: translateY(-5px);
 }
 
 .anetari h3 {
   color: var(--ngjyra-kryesore);
   margin-bottom: 8px;
+}
+
+.sticker {
+  position: absolute;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.s1 {
+  top: 20px;
+  left: 3%;
+  font-size: 5rem;
+  transform: rotate(-20deg);
+}
+.s2 {
+  top: 80px;
+  right: 4%;
+  font-size: 3.5rem;
+  transform: rotate(18deg);
+}
+.s3 {
+  top: 330px;
+  left: 5%;
+  font-size: 4rem;
+  transform: rotate(-35deg);
+}
+.s4 {
+  top: 380px;
+  right: 6%;
+  font-size: 5rem;
+  transform: rotate(25deg);
+}
+.s5 {
+  bottom: 30px;
+  left: 45%;
+  font-size: 3rem;
+  transform: rotate(8deg);
 }
 
 @media (max-width: 600px) {
@@ -46,5 +94,9 @@
 
   .anetari {
     width: 100%;
+  }
+
+  .sticker {
+    display: none;
   }
 }
