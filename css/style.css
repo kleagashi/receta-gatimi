@@ -48,3 +48,11 @@ nav a:hover {
 .btn:hover {
   background: var(--ngjyra-kryesore);
 }
+
+@media (max-width: 600px) {
+  nav ul {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+}
