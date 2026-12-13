@@ -100,3 +100,13 @@
   justify-content: center;
   gap: 12px;
 }
+
+@media (max-width: 600px) {
+  .hero-content h1 {
+    font-size: 1.8rem;
+  }
+
+  .slide {
+    height: 220px;
+  }
+}
