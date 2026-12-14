@@ -9,19 +9,21 @@ form {
   max-width: 400px;
   background: white;
   padding: 20px;
-  border: 1px solid #ddd;
+  border: 1px solid #ffd6e0;
   border-radius: 8px;
 }
 
 form h1 {
   text-align: center;
   margin-bottom: 15px;
+  color: #d6577b;
 }
 
 label {
   display: block;
   margin-top: 10px;
   font-weight: bold;
+  color: #4a3040;
 }
 
 input[type="text"],
@@ -31,14 +33,14 @@ select {
   width: 100%;
   padding: 8px;
   margin-top: 4px;
-  border: 1px solid #bbb;
+  border: 1px solid #ffd6e0;
   border-radius: 5px;
 }
 
 input:focus,
 select:focus {
   outline: none;
-  border-color: #d96b27;
+  border-color: #d6577b;
 }
 
 .error {
@@ -52,7 +54,7 @@ select:focus {
   width: 100%;
   margin-top: 15px;
   padding: 10px;
-  background: #d96b27;
+  background: #d6577b;
   color: white;
   border: none;
   border-radius: 5px;
@@ -60,7 +62,7 @@ select:focus {
 }
 
 .btn:hover {
-  background: #b85314;
+  background: #ef8fa9;
 }
 
 #successMsg {
@@ -73,7 +75,7 @@ select:focus {
 .footer {
   text-align: center;
   padding: 15px;
-  background: #222;
+  background: #d6577b;
   color: white;
   margin-top: 30px;
 }

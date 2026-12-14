@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="sq">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Regjistrohu</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/forms.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar">
+        <a href="../index.html">Ballina</a>
+        <a href="recetat.html">Recetat</a>
+        <a href="register.html">Regjistrohu</a>
+      </nav>
+    </header>
+
+    <main class="form-container">
+      <form id="registerForm">
+        <h1>Regjistrohu</h1>
+
+        <label for="name">Emri</label>
+        <input type="text" id="name" />
+        <span class="error" id="nameError"></span>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" />
+        <span class="error" id="emailError"></span>
+
+        <label for="password">Fjalekalimi</label>
+        <input type="password" id="password" />
+        <button type="button" id="showBtn">Shfaq</button>
+        <span class="error" id="passwordError"></span>
+
+        <label for="confirmPassword">Konfirmo fjalekalimin</label>
+        <input type="password" id="confirmPassword" />
+        <span class="error" id="confirmError"></span>
+
+        <label for="level">Niveli i gatimit</label>
+        <select id="level">
+          <option value="">Zgjedh nivelin</option>
+          <option value="fillestar">Fillestar</option>
+          <option value="mesatar">Mesatar</option>
+          <option value="avancuar">Avancuar</option>
+        </select>
+        <span class="error" id="levelError"></span>
+
+        <p>Kategoria e preferuar:</p>
+        <label
+          ><input type="radio" name="category" value="Pasta" /> Pasta</label
+        >
+        <label><input type="radio" name="category" value="Supe" /> Supe</label>
+        <label
+          ><input type="radio" name="category" value="Embelsira" />
+          Embelsira</label
+        >
+        <span class="error" id="categoryError"></span>
+
+        <label> <input type="checkbox" id="terms" /> Pranoj kushtet </label>
+        <span class="error" id="termsError"></span>
+
+        <button type="submit" class="btn">Regjistrohu</button>
+        <p id="successMsg"></p>
+      </form>
+    </main>
+
+    <footer class="footer">
+      <p>2026 Kuzhina Jone</p>
+    </footer>
+
+    <script src="../js/register.js"></script>
+  </body>
+</html>
