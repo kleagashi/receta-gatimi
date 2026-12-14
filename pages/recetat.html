@@ -23,32 +23,37 @@
         <input type="text" id="searchInput" placeholder="Kerko recete..." />
         <select id="categoryFilter">
           <option value="all">Te gjitha</option>
-          feature/recipes-page
           <option value="Tradicionale">Tradicionale</option>
           <option value="Pasta & Sallata">Pasta &amp; Sallata</option>
-          
           <option value="Pasta">Pasta</option>
           <option value="Supe">Supe</option>
-         main
           <option value="Embelsira">Embelsira</option>
         </select>
       </div>
 
       <div class="recipes-list">
         <div class="card">
-
-          feature/recipes-page
           <img src="../images/pasta-1.jpg" alt="Pasta" />
           <span class="category">Pasta &amp; Sallata</span>
           <h2>Pasta</h2>
           <p>Makarona, salce domatesh, hudher dhe vaj ulliri.</p>
+          <div class="recipe-details" hidden>
+            Ziej makaronat, pergatit salcen me domate, hudher dhe vaj ulliri,
+            dhe perziej se bashku.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
           <img src="../images/cesar_salad-2.jpg" alt="Cesar Salad" />
           <span class="category">Pasta &amp; Sallata</span>
           <h2>Cesar Salad</h2>
-          <p>Sallate e gjelber, pule, bukë e thekur dhe salce.</p>
+          <p>Sallate e gjelber, pule, buke e thekur dhe salce.</p>
+          <div class="recipe-details" hidden>
+            Prit sallaten dhe mishin e pules, shto buken e thekur dhe hidh
+            salcen persiper.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
@@ -56,6 +61,11 @@
           <span class="category">Embelsira</span>
           <h2>Cookies</h2>
           <p>Miell, gjalpe, sheqer dhe copa cokollate.</p>
+          <div class="recipe-details" hidden>
+            Perziej gjalpin me sheqerin, shto miellin dhe copat e cokollates,
+            dhe piqi ne furre.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
@@ -63,6 +73,11 @@
           <span class="category">Tradicionale</span>
           <h2>Fli</h2>
           <p>Brume i lengshem, kajmak dhe pjekje e shtruar.</p>
+          <div class="recipe-details" hidden>
+            Shtro shtresat e brumit me kajmak ne tepsi dhe piqi ne zjarr te
+            ngadalte.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
@@ -70,6 +85,11 @@
           <span class="category">Embelsira</span>
           <h2>Bakllave</h2>
           <p>Peta te holla, arra dhe sherbet.</p>
+          <div class="recipe-details" hidden>
+            Vendos petat me arra te bluara, piqe derisa te skuqet dhe hidhi
+            sherbetin e ftohur.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
@@ -77,47 +97,86 @@
           <span class="category">Tradicionale</span>
           <h2>Llazanje</h2>
           <p>Peta llazanjeje, mish i grire, salce domatesh dhe djathe.</p>
+          <div class="recipe-details" hidden>
+            Shtreso petat me mish te grire, salce domatesh dhe djathe, dhe piqe
+            ne furre.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
+        </div>
 
+        <div class="card">
           <img src="../images/pasta-1.jpg" alt="Pasta me Domate" />
           <span class="category">Pasta</span>
           <h2>Pasta me Domate</h2>
           <p>Makarona, salce domatesh, hudher dhe borzilok.</p>
+          <div class="recipe-details" hidden>
+            Ziej makaronat dhe perziej me salce domatesh, hudher te shtypur dhe
+            gjethe borziloku.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
-          <img src="../images/pasta-2.jpg" alt="Pasta Carbonara" />
+          <img src="../images/pasta-7.jpg" alt="Pasta Carbonara" />
           <span class="category">Pasta</span>
           <h2>Pasta Carbonara</h2>
           <p>Spageti, veze, djathe dhe proshute.</p>
+          <div class="recipe-details" hidden>
+            Ziej spagetin, perzie me veze e djathe te grire dhe shto proshuten e
+            ferguar lehte.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
-          <img src="../images/supa-1.jpg" alt="Supe me Perime" />
+          <img src="../images/Supe-me-perime-8.jpg" alt="Supe me Perime" />
           <span class="category">Supe</span>
           <h2>Supe me Perime</h2>
           <p>Karota, patate, qepec dhe ereza.</p>
+          <div class="recipe-details" hidden>
+            Kaurdis qepen dhe karotat, shto patatet, ujin dhe ereza, dhe ziej
+            derisa te zbuten.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
-          <img src="../images/supa-2.jpg" alt="Supe me Kungull" />
+          <img src="../images/Supe-me-kungull-9.jpg" alt="Supe me Kungull" />
           <span class="category">Supe</span>
           <h2>Supe me Kungull</h2>
           <p>Kungull, qepec, hudher dhe pana.</p>
+          <div class="recipe-details" hidden>
+            Ziej kungullin me qepe dhe hudher, bluaje ne pure dhe shto pak pana
+            per kremozitet.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
-          <img src="../images/embelsira-1.jpg" alt="Petulla me Mjalte" />
+          <img
+            src="../images/Petulla-me-mjalte-10.jpg"
+            alt="Petulla me Mjalte"
+          />
           <span class="category">Embelsira</span>
           <h2>Petulla me Mjalte</h2>
           <p>Miell, veze, qumesht dhe mjalte.</p>
+          <div class="recipe-details" hidden>
+            Pergatit brumin me miell, veze dhe qumesht, skuqi ne vaj dhe hidhu
+            mjalte siper.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
 
         <div class="card">
-          <img src="../images/embelsira-2.jpg" alt="Kek me Cokollate" />
+          <img src="../images/kek-me-qokollate.jpg" alt="Kek me Cokollate" />
           <span class="category">Embelsira</span>
           <h2>Kek me Cokollate</h2>
           <p>Miell, kakao, sheqer, veze dhe cokollate.</p>
-main
+          <div class="recipe-details" hidden>
+            Perziej perberesit e kekut, piqe ne furre dhe mbuloje me glazure
+            cokollate.
+          </div>
+          <button type="button" class="view-btn">Shiko receten</button>
         </div>
       </div>
 

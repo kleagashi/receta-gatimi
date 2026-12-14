@@ -1,34 +1,15 @@
-const searchInput = document.getElementById("searchInput");
-const categoryFilter = document.getElementById("categoryFilter");
-const cards = document.querySelectorAll(".card");
-const noResults = document.getElementById("noResults");
+const viewButtons = document.querySelectorAll(".view-btn");
 
-function filterRecipes() {
-  const text = searchInput.value.toLowerCase();
-  const category = categoryFilter.value;
-  let count = 0;
+viewButtons.forEach(function (btn) {
+  btn.addEventListener("click", function () {
+    const card = btn.closest(".card");
+    const details = card.querySelector(".recipe-details");
+    details.classList.toggle("show");
 
-  for (let i = 0; i < cards.length; i++) {
-    const title = cards[i].querySelector("h2").textContent.toLowerCase();
-    const cardCat = cards[i].querySelector(".category").textContent;
-
-    const matchName = title.includes(text);
-    const matchCat = category === "all" || cardCat === category;
-
-    if (matchName && matchCat) {
-      cards[i].style.display = "block";
-      count++;
+    if (details.classList.contains("show")) {
+      btn.textContent = "Mbyll receten";
     } else {
-      cards[i].style.display = "none";
+      btn.textContent = "Shiko receten";
     }
-  }
-
-  if (count === 0) {
-    noResults.style.display = "block";
-  } else {
-    noResults.style.display = "none";
-  }
-}
-
-searchInput.addEventListener("input", filterRecipes);
-categoryFilter.addEventListener("change", filterRecipes);
+  });
+});
